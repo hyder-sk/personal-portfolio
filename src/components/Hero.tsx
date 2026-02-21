@@ -2,7 +2,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-[85vh] flex flex-col justify-center px-6 pt-24 pb-16 sm:px-10 md:px-16"
+      className="relative min-h-[85vh] flex flex-col justify-center px-6 pt-24 pb-8 sm:px-10 md:px-16"
     >
       <p className="text-accent font-medium text-sm uppercase tracking-widest mb-4">
         Hi, I&apos;m
